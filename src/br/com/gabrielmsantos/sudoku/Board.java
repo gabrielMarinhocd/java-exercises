@@ -1,4 +1,4 @@
-package gabrielmsantos.com.br.sudoku;
+package br.com.gabrielmsantos.sudoku;
 
 public class Board {
 

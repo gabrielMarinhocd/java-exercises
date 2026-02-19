@@ -1,4 +1,4 @@
-package gabrielmsantos.com.br.geometricexercise;
+package br.com.gabrielmsantos.geometricexercise;
 
 public interface GeometricForm {
     double getArea();

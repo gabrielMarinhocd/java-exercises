@@ -1,4 +1,4 @@
-package gabrielmsantos.com.br.sudoku;
+package br.com.gabrielmsantos.sudoku;
 
 import java.util.Scanner;
 

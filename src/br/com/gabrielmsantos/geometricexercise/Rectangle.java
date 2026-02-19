@@ -1,4 +1,4 @@
-package gabrielmsantos.com.br.geometricexercise;
+package br.com.gabrielmsantos.geometricexercise;
 
 public record Rectangle(double height, double base) implements GeometricForm {
 
